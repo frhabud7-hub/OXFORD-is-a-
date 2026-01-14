@@ -1,0 +1,8 @@
+{
+  "name": "OXFORD fresh",
+  "description": "An AI-powered platform to build full-stack web applications from natural language descriptions, covering Frontend, Backend, and Database schemas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
